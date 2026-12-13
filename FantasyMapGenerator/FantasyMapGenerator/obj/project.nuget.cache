@@ -1,0 +1,14 @@
+{
+  "version": 2,
+  "dgSpecHash": "Sn/51MO9RwU=",
+  "success": true,
+  "projectFilePath": "E:\\DEV\\WINFORMS\\Fantasy map generator\\FantasyMapGenerator\\FantasyMapGenerator\\FantasyMapGenerator.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\win10\\.nuget\\packages\\tedd.fastnoise\\1.0.15\\tedd.fastnoise.1.0.15.nupkg.sha512",
+    "C:\\Users\\win10\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\10.0.15\\microsoft.windowsdesktop.app.ref.10.0.15.nupkg.sha512",
+    "C:\\Users\\win10\\.nuget\\packages\\microsoft.netcore.app.ref\\10.0.15\\microsoft.netcore.app.ref.10.0.15.nupkg.sha512",
+    "C:\\Users\\win10\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\10.0.15\\microsoft.aspnetcore.app.ref.10.0.15.nupkg.sha512",
+    "C:\\Users\\win10\\.nuget\\packages\\microsoft.netcore.app.host.win-x64\\10.0.15\\microsoft.netcore.app.host.win-x64.10.0.15.nupkg.sha512"
+  ],
+  "logs": []
+}

@@ -1,0 +1,29 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "Tedd.FastNoise/1.0.15": {
+        "runtime": {
+          "lib/net10.0/Tedd.FastNoise.dll": {
+            "assemblyVersion": "1.0.15.0",
+            "fileVersion": "1.0.15.0",
+            "localPath": "Tedd.FastNoise.dll"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Tedd.FastNoise/1.0.15": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-jF6wfZgnPtD8EdZnR/yEsYf2JsqW24Qw0BEEc43IFPXT8m1n8E2vhgXyON0frLIbCsx5BOG0x4TBNxHkRph6PA==",
+      "path": "tedd.fastnoise/1.0.15",
+      "hashPath": "tedd.fastnoise.1.0.15.nupkg.sha512"
+    }
+  }
+}
